@@ -1,0 +1,36 @@
+Actividad 1. Análisis de casos
+ Actividad de aprendizaje Haga clic para ver más opciones
+Instrucciones:
+
+Se sugiere trabajar de manera individual.
+
+1. Consulta el material que se encuentra a continuación y tómate el tiempo para entenderlo. Te sugerimos elaborar una síntesis de los puntos más importantes.
+
+Peña, S. (2017).  Análisis de Datos Haga clic para ver más opciones [Archivo PDF]. https://core.ac.uk/download/pdf/326425169.pdf
+Texto Completo
+
+Molina López, J. M., & García Herrero, J. (2006).  Técnicas de análisis de datos Haga clic para ver más opciones [Archivo PDF]. https://matema.ujaen.es/jnavas/web_recursos/archivos/weka%20master%20recursos%20naturales/apuntesAD.pdf
+Texto Completo
+
+Ministerio de Tecnologías de la Información y las Comunicaciones. (2018).  Herramientas de analítica para la explotación de datos Haga clic para ver más opciones [Archivo PDF]. https://herramientas.datos.gov.co/sites/default/files/2020-11/Inventario%20herramientas%20anal%C3%ADtica_0.pdf
+Texto Completo
+
+Comunicación Numérica. (2023). Data Anlytics - Tipos de análisis de datos | Comunicación Numérica [Video]. YouTube. https://www.youtube.com/watch?v=kFv2E3QmIDo
+
+Montoya Suárez, E., & Yáñez Barbosa, D. Y. (2022).  Analítica de datos: Una tendencia para la toma de decisiones empresariales en las organizaciones Haga clic para ver más opciones [Archivo PDF]. https://repository.unilibre.edu.co/bitstream/handle/10901/24140/Articulo%20analitica%20de%20datos%20FINAL.pdf?sequence=3
+Texto Completo
+
+2. Descarga el siguiente archivo y elabora el análisis que se solicita:
+
+ NOMBRE Haga clic para ver más opciones
+
+
+ Rúbrica de evaluación Haga clic para ver más opciones   Presiona este enlace para revisar el instrumento de evaluación de la actividad. Haga clic para ver más opciones
+
+3. Guarda el archivo en formato .pdf con el número de la Actividad y las iniciales de tu nombre de la siguiente manera: A#_ADZ.pdf
+
+4. Para enviar la actividad al tutor:
+Presiona el título de la Actividad.
+Presiona el botón «Examinar equipo».
+Localiza la ruta donde lo guardaste y elige el archivo para adjuntarlo.
+Por último, oprime el botón «Enviar».
